@@ -1,5 +1,3 @@
-# Sobre el Hackatón Democracia Digital
-
 ## ¿Qué es?
 Un hackatón colaborativo donde crearemos la aplicación móvil para recolectar firmas de apoyo para Consultas Populares, Iniciativas Ciudadanas de Ley y Candidaturas Independientes. 
 
