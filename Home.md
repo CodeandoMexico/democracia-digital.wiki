@@ -8,7 +8,7 @@ Un hackatón colaborativo donde crearemos la aplicación móvil para recolectar 
 
 ----
 
-* Sobre el Hackatón
+* [Sobre el Hackatón](https://github.com/CodeandoMexico/democracia-digital/wiki/Sobre-el-Hackat%C3%B3n)
 * ¿Cómo puedo participar?
 * Dinámica del Hackatón
 * Referencias útiles
